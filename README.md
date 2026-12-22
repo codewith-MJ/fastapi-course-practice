@@ -31,17 +31,17 @@ LLM 에이전트 애플리케이션을 서비스로 내놓으려면 결국 API �
 
 강의의 프로젝트 순서를 따라가며, 끝낸 단계는 ✅로 바꿉니다.
 
-| | 단계 | 만드는 것 | 다루는 내용 |
-|:-:|---|---|---|
-| ⬜ | **Python OOP** | 객체 지향 복습 예제 | 추상화, 생성자, 캡슐화, 상속, 다형성, 합성 |
-| ⬜ | **Project 1**<br>Request Method Logic | Books API | 엔드포인트 정의, path·query parameter, GET·POST·PUT·DELETE |
-| ⬜ | **Project 2**<br>Move Fast with FastAPI | Books API 2 | Pydantic 요청 검증, `Field` 제약, path·query 검증, 상태 코드, `HTTPException` |
-| ⬜ | **Project 3**<br>Complete RESTful APIs | Todo API | SQLAlchemy ORM과 모델, DB 세션 의존성 주입, Todo CRUD |
-| ⬜ | **Project 3**<br>Authentication & Authorization | Todo API + 사용자 | 라우터 분리, 일대다 관계와 외래 키, 비밀번호 해싱, JWT 발급·검증, 사용자별 접근 제어, 관리자 라우터 |
-| ⬜ | **Production Database** | PostgreSQL 연결 | SQLite에서 PostgreSQL로 전환 |
-| ⬜ | **Project 3.5**<br>Alembic Data Migration | 마이그레이션 | revision 작성, upgrade·downgrade |
-| ⬜ | **Project 4**<br>Unit & Integration Testing | 테스트 코드 | pytest 기초와 fixture, 테스트용 DB와 의존성 교체, 라우터별 API 테스트 |
-| ⬜ | **Deployment** | 배포 | Render 배포, 운영용 PostgreSQL 연결 |
+|     | 단계                                            | 만드는 것           | 다루는 내용                                                                                         |
+| :-: | ----------------------------------------------- | ------------------- | --------------------------------------------------------------------------------------------------- |
+| ⬜  | **Python OOP**                                  | 객체 지향 복습 예제 | 추상화, 생성자, 캡슐화, 상속, 다형성, 합성                                                          |
+| ⬜  | **Project 1**<br>Request Method Logic           | Books API           | 엔드포인트 정의, path·query parameter, GET·POST·PUT·DELETE                                          |
+| ⬜  | **Project 2**<br>Move Fast with FastAPI         | Books API 2         | Pydantic 요청 검증, `Field` 제약, path·query 검증, 상태 코드, `HTTPException`                       |
+| ⬜  | **Project 3**<br>Complete RESTful APIs          | Todo API            | SQLAlchemy ORM과 모델, DB 세션 의존성 주입, Todo CRUD                                               |
+| ⬜  | **Project 3**<br>Authentication & Authorization | Todo API + 사용자   | 라우터 분리, 일대다 관계와 외래 키, 비밀번호 해싱, JWT 발급·검증, 사용자별 접근 제어, 관리자 라우터 |
+| ⬜  | **Production Database**                         | PostgreSQL 연결     | SQLite에서 PostgreSQL로 전환                                                                        |
+| ⬜  | **Project 3.5**<br>Alembic Data Migration       | 마이그레이션        | revision 작성, upgrade·downgrade                                                                    |
+| ⬜  | **Project 4**<br>Unit & Integration Testing     | 테스트 코드         | pytest 기초와 fixture, 테스트용 DB와 의존성 교체, 라우터별 API 테스트                               |
+| ⬜  | **Deployment**                                  | 배포                | Render 배포, 운영용 PostgreSQL 연결                                                                 |
 
 <br>
 
