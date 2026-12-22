@@ -51,7 +51,7 @@ LLM 에이전트 애플리케이션을 서비스로 내놓으려면 결국 API �
 
 ```
 fastapi-course-practice/
-├── OOP/                # 객체 지향 복습
+├── oop/                # 객체 지향 복습
 ├── Project 1/          # Books API
 ├── Project 2/          # Books API 2 (검증, 상태 코드)
 ├── Project 3/          # Todo API (DB, 인증)
