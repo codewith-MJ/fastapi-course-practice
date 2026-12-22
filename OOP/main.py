@@ -1,4 +1,4 @@
-import Enemy
+from enemy import Enemy
 
 enemy = Enemy()
 
